@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: awesome-almeida-bac8669a11-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: awesome-almeida-bac8669a11
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
